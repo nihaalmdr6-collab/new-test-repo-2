@@ -1,0 +1,3 @@
+ER-059 Pull Request Approval Test
+Purpose: Verify approval governance before merging.
+Test branch: zeroui-er059-approval-test

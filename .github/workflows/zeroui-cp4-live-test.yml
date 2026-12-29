@@ -1,13 +1,21 @@
-name: ZeroUI CP4 Live Test
+
+name: ZeroUI CP4 db_migration Test
 
 on:
   workflow_dispatch:
 
 jobs:
-  cp4-live-test:
+  db_migration_check:
+    name: Controlled ER-007 Failure Test
     runs-on: ubuntu-latest
+
     steps:
-      - name: Verify CI execution
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Simulate failed database migration check
         run: |
-          echo "ZeroUI CP4 live integration test"
-          echo "GitHub Actions job completed successfully"
+          echo "Starting controlled ER-007 test"
+          echo "Simulating a failed database migration check"
+          echo "No database changes will be made"
+          exit 1

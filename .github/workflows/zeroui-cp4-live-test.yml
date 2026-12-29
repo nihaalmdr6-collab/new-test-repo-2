@@ -1,0 +1,13 @@
+name: ZeroUI CP4 Live Test
+
+on:
+  workflow_dispatch:
+
+jobs:
+  cp4-live-test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Verify CI execution
+        run: |
+          echo "ZeroUI CP4 live integration test"
+          echo "GitHub Actions job completed successfully"
